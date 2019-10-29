@@ -1,11 +1,15 @@
-## **Protoboard**
+## **Electrical components**
 
-## **Arduino**
+* Protoboard
+* Arduino
+* Resistences 1k
+* Photoresistor
+* Led
+* HCSR04 (movment sensor)
+* Cable
 
-## **Resistences 1k**
+## **No electrical components**
 
-## **Photoresistor**
-
-## **Led**
-
-## **HCSR04 (movment sensor)**
+* Pumpkin
+* Whooden box
+* Black painting spray
